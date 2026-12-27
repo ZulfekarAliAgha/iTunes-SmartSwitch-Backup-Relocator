@@ -144,13 +144,13 @@ VERSION: v0.79 by Zulali 12/12/2026
 
 ![](./iTunes%20%2B%20SmartSwitch%20Backup%20Relocator%20v0.79%20%5BInstaller%5D%20Warning.png)
 
-> **1. Relocator Installer — Warning (`Relocator Installer.cmd`):** Reminds you to close iTunes, Apple Devices, and Samsung Smart Switch completely before proceeding so active backup files are not locked.
+> **1. Relocator Installer — Warning (`Relocator Installer.cmd`):** Reminds you to close Apple iTunes, Apple Devices, and Samsung Smart Switch before continuing, and explains how existing `C:` backups are preserved as `Backup_C_Drive` and `SmartSwitch_C_Drive`.
 
 <br>
 
 ![](./iTunes%20%2B%20SmartSwitch%20Backup%20Relocator%20v0.79%20%5BInstaller%5D.png)
 
-> **2. Relocator Installer — Setup (`Relocator Installer.cmd`):** Prompts you to select the destination drive or folder where device backups will be stored.
+> **2. Relocator Installer — Menu (`Relocator Installer.cmd`):** Detects installed backup apps (`Apple iTunes`, `Apple Devices`, and `Samsung Smart Switch`) and lets you choose which ones to relocate.
 
 <br>
 
