@@ -133,6 +133,33 @@ VERSION: v0.79 by Zulali 12/12/2026
 ===================================================================
 ```
 
+
 ### 📝 Changelog
 
 - v0.79 (12/12/2026): Initial baseline release.
+
+---
+
+## 🖥️ Screenshots
+
+![](./iTunes%20%2B%20SmartSwitch%20Backup%20Relocator%20v0.79%20%5BInstaller%5D%20Warning.png)
+
+> **1. Relocator Installer — Warning (`Relocator Installer.cmd`):** Reminds you to close iTunes, Apple Devices, and Samsung Smart Switch completely before proceeding so active backup files are not locked.
+
+<br>
+
+![](./iTunes%20%2B%20SmartSwitch%20Backup%20Relocator%20v0.79%20%5BInstaller%5D.png)
+
+> **2. Relocator Installer — Setup (`Relocator Installer.cmd`):** Prompts you to select the destination drive or folder where device backups will be stored.
+
+<br>
+
+![](./iTunes%20%2B%20SmartSwitch%20Backup%20Relocator%20v0.79%20%5BInstaller%5D%20Success.png)
+
+> **3. Relocator Installer — Completed (`Relocator Installer.cmd`):** Confirms existing backups are preserved, reports `Folder Junctions: Created`, and prints `Installation sequence completed.`
+
+<br>
+
+![](./iTunes%20%2B%20SmartSwitch%20Backup%20Relocator%20v0.79%20%5BUninstaller%5D.png)
+
+> **4. Relocator Uninstaller (`Relocator Uninstaller.cmd`):** Removes the folder junctions cleanly while preserving existing backups, reports `Folder Junctions: Removed`, and prints `Uninstallation sequence completed.`
